@@ -1,0 +1,16 @@
+.like-counter {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  color: #65676b;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
+.comment-share-counter {
+  display: flex;
+  gap: 1rem;
+  color: #65676b;
+  font-size: 0.875rem;
+  cursor: pointer;
+}

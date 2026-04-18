@@ -1,0 +1,47 @@
+.user-avatar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.user-avatar__image {
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.user-avatar__name {
+  font-weight: 600;
+  color: var(--text-color);
+  display: inline-block;
+}
+
+.user-avatar--small .user-avatar__image {
+  width: 40px;
+  height: 40px;
+}
+
+.user-avatar--small .user-avatar__name {
+  font-size: 0.75rem;
+  transform: translateY(-2px);
+}
+
+.user-avatar--medium .user-avatar__image {
+  width: 48px;
+  height: 48px;
+}
+
+.user-avatar--medium .user-avatar__name {
+  font-size: 0.875rem;
+  transform: translateY(-2px);
+}
+
+.user-avatar--large .user-avatar__image {
+  width: 56px;
+  height: 56px;
+}
+
+.user-avatar--large .user-avatar__name {
+  font-size: 1rem;
+  transform: translateY(-2px);
+}
